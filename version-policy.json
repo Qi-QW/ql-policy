@@ -1,0 +1,9 @@
+{
+  "latestVersion": "2.0.0",
+  "minSupportedVersion": "2.0.0",
+  "disabledVersions": [],
+  "forceUpdate": false,
+  "updateNotice": "发现新版本，建议向开发者本人免费获取最新正版安装包。",
+  "blockedTitle": "当前版本已由开发者停用",
+  "blockedMessage": "为保障账单安全并防止旧版流散或被他人冒用，开发者已停用此版本。请联系开发者本人获取最新免费正版安装包（本软件永久免费，切勿向任何第三方付费购买）。"
+}
